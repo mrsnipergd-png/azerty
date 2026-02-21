@@ -1,0 +1,56 @@
+body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        font-family: Arial, sans-serif;
+        text-align: center;
+        overflow: hidden;
+    }
+
+    h1 {
+        font-size: 2.5em;
+        color: white;
+        margin-bottom: 40px;
+    }
+
+    .buttons {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 320px;
+        align-items: center;
+    }
+
+    button {
+        padding: 15px;
+        font-size: 18px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: all 0.15s ease;
+        width: 100%;
+        white-space: normal;
+    }
+
+    #yesBtn {
+        background-color: #4CAF50;
+        color: white;
+        font-size: 20px;
+    }
+
+    #noBtn {
+        background-color: #f44336;
+        color: white;
+        position: relative;
+    }
+
+    #message {
+        margin-top: 30px;
+        font-size: 1.8em;
+        color: white;
+    }
